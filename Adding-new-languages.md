@@ -1,4 +1,4 @@
-The website and visualisations should pick up new languages automatically. On the [staging site](https://dral-stg.kdl.kcl.ac.uk) all imported languages are available via the visualisation "settings" window. One the [live site](https://dral.kdl.kcl.ac.uk/wagtail), you can control which languages are available to the site visitors by configuring their visibility in the admin interface.
+The website and visualisations should pick up new languages automatically. On the [staging site](https://dral-stg.kdl.kcl.ac.uk/wagtail) all imported languages are available via the visualisation "settings" window. One the [live site](https://dral.kdl.kcl.ac.uk/wagtail), you can control which languages are available to the site visitors by configuring their visibility in the admin interface.
 
 https://dral.kdl.kcl.ac.uk/wagtail/dral_text/text/
 
