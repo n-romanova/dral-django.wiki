@@ -1,4 +1,5 @@
-To import data on the staging site for "Distant Reading across Languages" (DRaL)
+**For project partners:**
+to import data on the staging site for "Distant Reading across Languages" (DRaL)
 
 1) follow the link to the Import page: https://dral-stg.kdl.kcl.ac.uk/import/
 
